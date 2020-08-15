@@ -1,3 +1,31 @@
+## Structs
+
+A struct can be defined using the `struct {}` type constructor.
+
+```
+type Employee = struct {
+    // struct body
+}
+```
+
+### Fields
+
+Structs are composed solely of fields, defined with the `<name>: <type>` syntax and separated by commas.
+
+```
+type Employee = struct {
+    name: str, dept: i32
+}
+```
+
+### Construction
+
+Structs can be constructed using the initializer syntax:
+
+```
+let a = Employee(name: "Jenna", dept: 12)
+```
+
 ## Classes
 
 A class can be defined using the `class {}` type constructor.
@@ -41,7 +69,7 @@ Free functions inside classes are not allowed.
 Cyan does not have explicit class constructors. To instantiate a class, use the initializer syntax.
 
 ```
-let a = Request { body: "Ping", uid: 4 }
+let a = Request(body: "Ping", uid: 4)
 ```
 
 #### Default values
@@ -60,7 +88,7 @@ type Request = class {
 ```
 
 ```
-let a = Request { body: "Ping" }
+let a = Request(body: "Ping")
 
 print(a.uid) // 5
 ```
