@@ -1,3 +1,19 @@
+## Unions
+
+A union accepts multiple types.
+
+```
+type Resource = Employee | Machine | ThirdParty
+```
+
+## Intersections
+
+An intersection accepts values that are of all specified types at the same type.
+
+```
+type Loggable = Into<str> & Entity.Timestamped
+```
+
 ## Structs
 
 A struct can be defined using the `struct {}` type constructor.
