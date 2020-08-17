@@ -30,3 +30,48 @@ function (i32).square() => this * n
 
 25.square()
 ```
+
+## Attributes
+
+Functions can have attributes.
+
+```
+[<attribute_list>]
+function doThing() {
+    // ...
+}
+```
+
+### Tag attributes
+
+Tag attributes simply indicate their presence on a function.
+
+```
+[unsafe, experimental]
+function doDanegrousThing() {
+    // ...
+}
+```
+
+### Value attributes
+
+Value attributes associate a particular value to some characteristic they define.
+
+```
+[path = "/home"]
+function homepage(): Http.Response {
+    // ...
+}
+```
+
+
+### Complex value attributes
+
+Complex value attributes allow defining complex metadata on functions.
+
+```
+[Command(name: "echo", rateLimit: 15, permission: "commands.echo")]
+function echoCommand() {
+    // ...
+}
+```
