@@ -13,7 +13,7 @@ Separators can also be used between digits.
 ```
 1_000_000
 0xFF_0A_00
-0b1011001_1111100_0001010
+0b1011001_11111001_0001010
 ```
 
 ## Strings
