@@ -75,3 +75,23 @@ function echoCommand() {
     // ...
 }
 ```
+
+## Tests
+
+Test functions can be defined as so with the `test` keyword.
+
+Assertions use the `assert` keyword on a boolean expression.
+
+`assert` can be used before a block to assert an operation does not throw an error.
+
+```
+test function shouldWork() {
+    assert 1 == 1
+
+    assert {
+        operation()
+    }
+}
+```
+
+Test functions cannot be called directly.
