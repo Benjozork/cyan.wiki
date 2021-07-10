@@ -18,8 +18,8 @@ char - UTF-8         (1-4 bytes)
 Complex types are laid out in the following way.
 
 ```
-array  - [t: i32, s: i32, ...x: i32] (t = element type (typeident); s = size (int32le); x = data, members ordered by index)
-struct - [t: i32, ...x: i32]         (t = type (typeident); x = data, field values ordered by index) 
+array  - [s: i32, ...x: i32] (s = size (int32le); x = data, members ordered by index)
+struct - [...x: i32]         (x = data, field values ordered by index) 
 ```
 
 As you can see, all values inside complex types are encoded as 32-bit integers.
